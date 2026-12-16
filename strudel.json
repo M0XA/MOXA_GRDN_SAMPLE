@@ -1,0 +1,12 @@
+{
+"_base": "https://raw.githubusercontent.com/M0XA/MOXA_GRDN_SAMPLE/main/",
+  
+"grdn_fx1": "audio/racing_alien_2.wav",
+  
+"grdn_drum": "audio/grain_slap_loop_clang.wav",
+  
+"grdn_choir1": "audio/grdn_choir1.wav",
+
+"grdn_choir2": "audio/grdn_choir2.wav"
+  
+}
